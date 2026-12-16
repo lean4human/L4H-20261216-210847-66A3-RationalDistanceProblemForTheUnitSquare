@@ -9,5 +9,33 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261216-210847-66A3-RationalDistanceProblemForTheUnitSquare",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "d03d6c66e9a00bb9f5c15f3df544ec33970aee2171473176f425f70ad97d64d0",
+      "source": {
+        "revision": "9c8df0888ef540fec28e0eebc048e37962f276d9",
+        "path": "README.md",
+        "sha256": "6199804489e28ecc60f1d89341b27372f0434efe7df070afc6edabc0547d7114",
+        "authors": [
+          "Richard K. Guy"
+        ],
+        "locator": "Richard K. Guy, Unsolved Problems in Number Theory, 3rd ed. (Springer, 2004), Section D19, the planar four-vertex question for the unit square.",
+        "prior_credit": "Richard K. Guy records the problem in D19. Bremner and Ulas restate it and cite T. G. Berry’s results for three vertices. Corvaja, Turchet and Zannier report that the four-vertex case was still open in 2025."
+      },
+      "reading": {
+        "en": {
+          "statement": "Does there exist a point $P=(x,y)\\in\\mathbb{R}^{2}$ whose Euclidean distances to all four vertices of the unit square belong to $\\mathbb{Q}$?",
+          "title": "Rational Distance Problem for the Unit Square",
+          "value": "A single existence proposition lets a checked proof or disproof answer the whole question. It fixes the four vertices and requires a rational value for each Euclidean distance from one point in the real plane."
+        },
+        "zh": {
+          "statement": "实平面中是否存在一点 $P=(x,y)\\in\\mathbb{R}^{2}$，使得它到单位正方形四个顶点的欧氏距离都属于 $\\mathbb{Q}$？",
+          "title": "单位正方形有理距离问题",
+          "value": "用一个存在命题表达完整原题，使经核验的证明或否证能够直接回答问题。命题固定正方形的四个顶点，要求实平面中同一点到每个顶点的欧氏距离都是有理数。"
+        }
+      }
+    }
+  }
 }
